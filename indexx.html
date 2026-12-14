@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SN5 — Premium raqamli mahsulotlar studiyasi</title>
+<meta name="description" content="SN5 — veb-ilovalar, SaaS va raqamli mahsulotlarni yuqori sifatda yaratuvchi premium studiya.">
+<meta name="theme-color" content="#07070c">
+<meta property="og:title" content="SN5 — Premium raqamli studiya">
+<meta property="og:description" content="Zamonaviy veb-ilovalar va SaaS mahsulotlar.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"SN5","description":"Premium raqamli mahsulotlar studiyasi"}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%236366f1'/%3E%3Ctext x='16' y='22' font-size='15' font-weight='700' text-anchor='middle' fill='white' font-family='sans-serif'%3E5%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem('sn5t');if(t==='light'||(!t&&matchMedia('(prefers-color-scheme:light)').matches))document.documentElement.dataset.theme='light'}catch(e){}</script>
+<style>
+:root{--bg:#07070c;--fg:#f4f4f8;--mut:#9a9ab0;--card:rgba(255,255,255,.05);--bd:rgba(255,255,255,.1);--a:#6366f1;--b:#8b5cf6;--c:#22d3ee;--sh:0 20px 60px -20px rgba(0,0,0,.6)}
+:root[data-theme=light]{--bg:#f6f6fa;--fg:#12121a;--mut:#5d5d72;--card:rgba(255,255,255,.7);--bd:rgba(0,0,0,.08);--sh:0 20px 50px -25px rgba(30,30,80,.25)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font:400 16px/1.6 Inter,system-ui,sans-serif;background:var(--bg);color:var(--fg);transition:background .3s,color .3s;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--c);outline-offset:3px;border-radius:8px}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:96px 0}
+h1,h2,h3{line-height:1.08;letter-spacing:-.03em}
+h2{font-size:clamp(2rem,4.5vw,3rem);font-weight:800;margin-bottom:14px}
+.lead{color:var(--mut);max-width:560px;font-size:1.1rem}
+.grad{background:linear-gradient(110deg,var(--a),var(--b) 45%,var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.glass{background:var(--card);border:1px solid var(--bd);border-radius:20px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:var(--sh)}
+.glow{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(600px 400px at 70% -5%,rgba(99,102,241,.28),transparent),radial-gradient(500px 400px at 5% 60%,rgba(34,211,238,.12),transparent)}
+/* nav */
+header{position:fixed;inset:12px 0 auto;z-index:50}
+nav{display:flex;align-items:center;justify-content:space-between;height:60px;padding:0 18px;border-radius:18px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em}
+.logo b{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--a),var(--b));color:#fff;font-size:15px;box-shadow:0 6px 18px rgba(99,102,241,.45)}
+.links{display:flex;gap:4px}
+.links a{padding:8px 12px;border-radius:10px;font-size:.9rem;color:var(--mut);transition:.2s}
+.links a:hover,.links a.on{color:var(--fg);background:var(--bd)}
+.tools{display:flex;gap:8px;align-items:center}
+.ib{display:grid;place-items:center;width:38px;height:38px;border:0;border-radius:10px;background:transparent;color:var(--fg);cursor:pointer;transition:.2s}
+.ib:hover{background:var(--bd)}
+.menu{display:none}
+.sun{display:none}[data-theme=light] .sun{display:block}[data-theme=light] .moon{display:none}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:14px;border:1px solid var(--bd);font:600 .92rem Inter,sans-serif;color:var(--fg);background:var(--card);cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.btn.p{border:0;color:#fff;background:linear-gradient(120deg,var(--a),var(--b));box-shadow:0 10px 30px -8px rgba(99,102,241,.6)}
+.btn svg{transition:transform .2s}.btn:hover svg{transform:translateX(3px)}
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:center;padding:130px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:99px;font-size:.8rem;font-weight:600}
+.pill i{width:8px;height:8px;border-radius:50%;background:#34d399;animation:pulse 1.8s infinite}
+h1{font-size:clamp(2.8rem,7vw,5.2rem);font-weight:800;margin:22px 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.stage{perspective:1100px;height:380px;display:grid;place-items:center}
+.cube{position:relative;width:min(340px,80%);aspect-ratio:1;transform-style:preserve-3d;transition:transform .12s;animation:float 6s ease-in-out infinite}
+.cube div{position:absolute;inset:0;border-radius:30px}
+.l1{background:linear-gradient(135deg,var(--a),#5b21b6);box-shadow:0 40px 90px -20px rgba(99,102,241,.7)}
+.l2{transform:translateZ(55px);border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);backdrop-filter:blur(8px)}
+.l3{transform:translateZ(110px);inset:18%!important;border:1px solid rgba(255,255,255,.35);background:rgba(34,211,238,.14);backdrop-filter:blur(6px)}
+.l4{transform:translateZ(160px);display:grid;place-items:center;font-size:5.6rem;font-weight:800;letter-spacing:-.06em;color:#fff;text-shadow:0 20px 40px rgba(0,0,0,.4)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:30px}
+.stats b{display:block;font-size:2rem;font-weight:800;letter-spacing:-.03em}
+.stats span{color:var(--mut);font-size:.88rem}
+/* cards */
+.grid{display:grid;gap:18px;margin-top:44px}
+.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.card{padding:26px;transition:transform .3s,border-color .3s}
+.card:hover{transform:translateY(-6px);border-color:var(--a)}
+.ico{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:rgba(99,102,241,.14);color:var(--a);margin-bottom:18px}
+.card h3{font-size:1.15rem;margin-bottom:8px;letter-spacing:-.02em}
+.card p{color:var(--mut);font-size:.93rem}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.filters button{padding:8px 16px;border-radius:99px;border:1px solid var(--bd);background:var(--card);color:var(--fg);font:500 .85rem Inter,sans-serif;cursor:pointer;transition:.2s}
+.filters button.on{background:var(--a);border-color:var(--a);color:#fff}
+.thumb{height:150px;border-radius:14px;margin-bottom:18px;display:grid;place-items:center;font-size:3.4rem;font-weight:800;color:rgba(255,255,255,.92)}
+.tag{display:inline-block;margin:12px 6px 0 0;padding:3px 10px;border-radius:8px;background:var(--bd);font-size:.75rem}
+.hide{display:none!important}
+time{font-size:.8rem;color:var(--mut)}
+/* contact */
+form{display:grid;gap:14px;padding:30px;max-width:640px}
+input,textarea{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--fg);font:inherit;transition:.2s}
+input:focus,textarea:focus{outline:0;border-color:var(--a);box-shadow:0 0 0 4px rgba(99,102,241,.18)}
+textarea{min-height:140px;resize:vertical}
+.note{font-size:.85rem;color:var(--mut)}
+footer{border-top:1px solid var(--bd);padding:48px 0 36px;margin-top:40px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px}
+footer nav{all:unset;display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--mut);font-size:.9rem}
+footer a:hover{color:var(--a)}
+/* motion */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;z-index:99;background:linear-gradient(90deg,var(--a),var(--c))}
+#load{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--bg);transition:opacity .5s,visibility .5s}
+#load.off{opacity:0;visibility:hidden}
+#load .logo{font-size:2rem;animation:pop .7s both}
+@keyframes float{50%{translate:0 -14px}}
+@keyframes pulse{50%{opacity:.3}}
+@keyframes pop{from{opacity:0;transform:scale(.6)}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.stage{height:300px}.g4,.g3{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.links{display:none;position:absolute;top:70px;left:0;right:0;flex-direction:column;padding:10px;border-radius:18px;background:var(--bg);border:1px solid var(--bd)}.links.open{display:flex}.menu{display:grid}}
+@media(max-width:560px){section{padding:64px 0}.g4,.g3,.g2{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="M12 2l10 5-10 5L2 7zM2 17l10 5 10-5M2 12l10 5 10-5"/></symbol>
+<symbol id="zap" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><path d="M8 12a4 4 0 108 0 4 4 0 10-8 0M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 7l9 6 9-6"/></symbol>
+</svg>
+<div id="load"><span class="logo"><b>5</b>SN5</span></div>
+<div id="bar"></div><div class="glow"></div>
+
+<header><div class="wrap"><nav class="glass" aria-label="Asosiy menyu">
+  <a href="#home" class="logo" aria-label="SN5"><b>5</b>SN5</a>
+  <div class="links" id="links">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#portfolio">Portfolio</a><a href="#blog">Blog</a><a href="#contact">Contact</a>
+  </div>
+  <div class="tools">
+    <button class="ib" id="theme" aria-label="Mavzuni almashtirish"><svg class="i moon"><use href="#moon"/></svg><svg class="i sun"><use href="#sun"/></svg></button>
+    <a class="btn p" href="#contact" style="padding:9px 16px">Bog‘lanish</a>
+    <button class="ib menu" id="burger" aria-label="Menyu" aria-expanded="false"><svg class="i"><use href="#menu"/></svg></button>
+  </div>
+</nav></div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap">
+  <div>
+    <span class="pill glass"><i></i>Yangi loyihalar uchun ochiqmiz</span>
+    <h1>Kelajak mahsulotlarini <span class="grad">bugun</span> quramiz.</h1>
+    <p class="lead">SN5 — tezkor, xavfsiz va nafis veb-ilovalar yaratuvchi studiya. G‘oyangizni millionlar ishlatadigan mahsulotga aylantiramiz.</p>
+    <div class="cta"><a class="btn p" href="#contact">Loyihani boshlash <svg class="i"><use href="#arrow"/></svg></a><a class="btn" href="#portfolio">Ishlarimizni ko‘rish</a></div>
+  </div>
+  <div class="stage" id="stage" aria-hidden="true"><div class="cube" id="cube"><div class="l1"></div><div class="l2"></div><div class="l3"></div><div class="l4">SN5</div></div></div>
+</div></section>
+
+<div class="wrap rv"><div class="glass stats">
+  <div><b class="grad">120+</b><span>Yakunlangan loyiha</span></div><div><b class="grad">98%</b><span>Mamnun mijozlar</span></div>
+  <div><b class="grad">40+</b><span>Global mijoz</span></div><div><b class="grad">24/7</b><span>Qo‘llab-quvvatlash</span></div>
+</div></div>
+
+<section id="about"><div class="wrap rv">
+  <h2>Kichik jamoa. <span class="grad">Katta ta’sir.</span></h2>
+  <p class="lead">SN5 — dizaynerlar va muhandislardan iborat studiya. Maqsadimiz oddiy, chiroyli va ishonchli mahsulotlar yaratish.</p>
+  <div class="grid g3">
+    <div class="card glass"><h3 class="grad">Sifat</h3><p>Har piksel va har satr kod ustida alohida ishlaymiz.</p></div>
+    <div class="card glass"><h3 class="grad">Shaffoflik</h3><p>Jarayon, muddat va narx doim ochiq.</p></div>
+    <div class="card glass"><h3 class="grad">Tezlik</h3><p>Qisqa sprintlar — tez va ko‘rinadigan natija.</p></div>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap rv">
+  <h2>Biznesingiz uchun to‘liq yechimlar</h2><p class="lead">Strategiyadan ishga tushirishgacha bitta jamoa.</p>
+  <div class="grid g4">
+    <div class="card glass"><div class="ico"><svg class="i"><use href="#code"/></svg></div><h3>Veb-ilovalar</h3><p>React va Node.js asosida tezkor, masshtablanadigan ilovalar.</p></div>
+    <div class="card glass"><div class="ico"><svg class="i"><use href="#layers"/></svg></div><h3>UI/UX dizayn</h3><p>Foydalanuvchi odatlariga tayangan premium interfeyslar.</p></div>
+    <div class="card glass"><div class="ico"><svg class="i"><use href="#zap"/></svg></div><h3>SaaS mahsulotlar</h3><p>MVP dan to‘liq platformagacha: login, to‘lov, analitika.</p></div>
+    <div class="card glass"><div class="ico"><svg class="i"><use href="#shield"/></svg></div><h3>Xavfsizlik</h3><p>Kod auditi, himoya va tezlikni optimallashtirish.</p></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap rv">
+  <h2>Yaratgan mahsulotlarimiz</h2>
+  <div class="filters" id="filters" role="group" aria-label="Kategoriya"><button class="on" data-f="all">Hammasi</button><button data-f="Web">Web</button><button data-f="SaaS">SaaS</button><button data-f="Mobil">Mobil</button></div>
+  <div class="grid g3" id="plist">
+    <article class="card glass" data-c="Web"><div class="thumb" style="background:linear-gradient(135deg,#6366f1,#22d3ee)">N</div><h3>Nova Pay</h3><p>Fintech platforma uchun real-vaqt to‘lov paneli.</p><span class="tag">React</span><span class="tag">Node</span></article>
+    <article class="card glass" data-c="SaaS"><div class="thumb" style="background:linear-gradient(135deg,#8b5cf6,#ec4899)">O</div><h3>Orbit CRM</h3><p>Savdo jamoalari uchun tezkor CRM tizimi.</p><span class="tag">PostgreSQL</span><span class="tag">REST</span></article>
+    <article class="card glass" data-c="Mobil"><div class="thumb" style="background:linear-gradient(135deg,#0ea5e9,#6366f1)">F</div><h3>Fleet Go</h3><p>Kuryerlar uchun marshrut va buyurtma ilovasi.</p><span class="tag">PWA</span><span class="tag">Maps</span></article>
+  </div>
+</div></section>
+
+<section id="portfolio"><div class="wrap rv">
+  <h2>Tanlangan case-study’lar</h2><p class="lead">Natijaga yo‘naltirilgan ishlar.</p>
+  <div class="grid g2">
+    <article class="card glass"><div class="thumb" style="height:210px;background:linear-gradient(135deg,#22d3ee,#6366f1 60%,#8b5cf6)">+62%</div><h3>Nova Pay: konversiya o‘sishi</h3><p>Yangi to‘lov oqimi bilan birinchi chorakda konversiya 62% ga oshdi.</p></article>
+    <article class="card glass"><div class="thumb" style="height:210px;background:linear-gradient(135deg,#8b5cf6,#ec4899)">3×</div><h3>Orbit CRM: tezroq hisobotlar</h3><p>Hisobot tayyorlash vaqti 3 barobar qisqardi.</p></article>
+  </div>
+</div></section>
+
+<section id="blog"><div class="wrap rv">
+  <h2>Fikrlar va yangiliklar</h2>
+  <div class="grid g3">
+    <article class="card glass"><time datetime="2026-11-20">20 noyabr 2026</time><h3 style="margin-top:8px">SN5 ishga tushdi</h3><p>Yangi studiya va uning qadriyatlari haqida.</p></article>
+    <article class="card glass"><time datetime="2026-12-01">1 dekabr 2026</time><h3 style="margin-top:8px">Tez sayt — sotuvchi sayt</h3><p>Yuklanish tezligi konversiyaga qanday ta’sir qiladi.</p></article>
+    <article class="card glass"><time datetime="2026-12-08">8 dekabr 2026</time><h3 style="margin-top:8px">Dark mode to‘g‘ri qilinadi</h3><p>Ikki mavzuli dizayn uchun amaliy qoidalar.</p></article>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap rv">
+  <h2>Loyihangiz haqida yozing</h2><p class="lead">Tugmani bosganingizda pochta ilovangiz tayyor xat bilan ochiladi.</p>
+  <form class="glass" id="form" style="margin-top:36px">
+    <input name="name" placeholder="Ismingiz" required aria-label="Ism" minlength="2">
+    <input name="email" type="email" placeholder="Email" required aria-label="Email">
+    <textarea name="msg" placeholder="Xabaringiz" required aria-label="Xabar" minlength="10"></textarea>
+    <button class="btn p" type="submit" style="justify-self:start"><svg class="i"><use href="#mail"/></svg>Xat yozish</button>
+    <p class="note">Qabul qiluvchi manzilni <code>index.html</code> ichidagi <code>MAIL_TO</code> o‘zgaruvchisida o‘zgartiring.</p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a href="#home" class="logo"><b>5</b>SN5</a><p class="note" style="margin-top:12px;max-width:280px">Premium raqamli mahsulotlar studiyasi.</p></div>
+  <nav aria-label="Footer"><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#portfolio">Portfolio</a><a href="#blog">Blog</a><a href="#contact">Contact</a></nav>
+  <p class="note" style="width:100%">© <span id="y"></span> SN5. Barcha huquqlar himoyalangan.</p>
+</div></footer>
+
+<script>
+const MAIL_TO='hello@sn5.example';
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$('#y').textContent=new Date().getFullYear();
+addEventListener('load',()=>setTimeout(()=>$('#load').classList.add('off'),500));
+// theme
+$('#theme').onclick=()=>{const r=document.documentElement,l=r.dataset.theme==='light';l?delete r.dataset.theme:r.dataset.theme='light';try{localStorage.setItem('sn5t',l?'dark':'light')}catch(e){}};
+// mobile menu
+const lk=$('#links'),bg=$('#burger');
+bg.onclick=()=>bg.setAttribute('aria-expanded',lk.classList.toggle('open'));
+lk.onclick=e=>{if(e.target.tagName==='A'){lk.classList.remove('open');bg.setAttribute('aria-expanded','false')}};
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach(el=>io.observe(el));
+// scroll progress + active link
+const secs=$$('main section'),links=$$('.links a');
+addEventListener('scroll',()=>{const h=document.documentElement;$('#bar').style.width=scrollY/(h.scrollHeight-innerHeight)*100+'%';
+ let cur='home';secs.forEach(s=>{if(scrollY>=s.offsetTop-160)cur=s.id});links.forEach(a=>a.classList.toggle('on',a.hash==='#'+cur))},{passive:true});
+// 3D tilt
+const st=$('#stage'),cb=$('#cube');
+st.addEventListener('mousemove',e=>{const r=st.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;cb.style.transform=`rotateY(${x*36}deg) rotateX(${-y*28}deg)`});
+st.addEventListener('mouseleave',()=>cb.style.transform='');
+// filter
+$('#filters').onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('#filters button').forEach(x=>x.classList.toggle('on',x===b));
+ $$('#plist article').forEach(a=>a.classList.toggle('hide',b.dataset.f!=='all'&&a.dataset.c!==b.dataset.f))};
+// contact -> mailto
+$('#form').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
+ location.href=`mailto:${MAIL_TO}?subject=${encodeURIComponent('SN5: '+f.get('name'))}&body=${encodeURIComponent(f.get('msg')+'\n\n'+f.get('name')+' — '+f.get('email'))}`};
+</script>
+</body>
+</html>
